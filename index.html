@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tranzo | قنوات Tranzo الرسمية</title>
+<meta name="description" content="كوميديا مصرية كل يوم، فيديو جديد كل مغربية. تابع Tranzo على يوتيوب وتيك توك وفيسبوك.">
+<meta name="theme-color" content="#1b1035">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tranzo">
+<meta property="og:description" content="كوميديا مصرية كل يوم، فيديو جديد كل مغربية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#150b2e;
+    --purple:#7c3aed;
+    --purple-soft:#a78bfa;
+    --yellow:#ffd23f;
+    --ink:#f8f5ff;
+    --muted:#bdb0e6;
+    --line:rgba(255,255,255,.12);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:44px 18px 36px;
+    background:
+      radial-gradient(120% 70% at 50% -10%, #4c1d95 0%, #2a1559 38%, #150b2e 68%, #0b0620 100%);
+    color:var(--ink);
+    font-family:"Cairo","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+      radial-gradient(40% 30% at 85% 8%, rgba(167,139,250,.28), transparent 70%),
+      radial-gradient(45% 35% at 10% 92%, rgba(124,58,237,.26), transparent 70%);
+    pointer-events:none;
+  }
+  main{
+    position:relative;
+    width:100%;
+    max-width:440px;
+    text-align:center;
+  }
+  .mark{
+    width:92px;height:92px;
+    margin:0 auto 22px;
+    border-radius:26px;
+    display:grid;place-items:center;
+    background:linear-gradient(150deg,#8b5cf6 0%,#6d28d9 55%,#4c1d95 100%);
+    border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 22px 46px -16px rgba(124,58,237,.85), inset 0 1px 0 rgba(255,255,255,.22);
+  }
+  .mark svg{display:block}
+  .kicker{
+    margin:0 0 10px;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.06em;
+    color:var(--muted);
+  }
+  h1{
+    margin:0;
+    font-size:clamp(34px,11vw,46px);
+    font-weight:800;
+    letter-spacing:-.01em;
+    line-height:1.1;
+  }
+  .tagline{
+    margin:10px auto 0;
+    max-width:22em;
+    font-size:15px;
+    line-height:1.85;
+    color:var(--muted);
+  }
+  .links{
+    display:grid;
+    gap:12px;
+    margin:28px 0 0;
+  }
+  .card{
+    display:flex;
+    align-items:center;
+    gap:13px;
+    padding:14px 15px;
+    border-radius:18px;
+    background:rgba(255,255,255,.055);
+    border:1px solid var(--line);
+    text-decoration:none;
+    color:inherit;
+    transition:transform .18s ease, background .18s ease, border-color .18s ease;
+  }
+  .card:hover,.card:focus-visible{
+    transform:translateY(-2px);
+    background:rgba(255,255,255,.1);
+    border-color:rgba(255,255,255,.26);
+    outline:none;
+  }
+  .card:active{transform:translateY(0)}
+  .icon{
+    flex:0 0 auto;
+    width:44px;height:44px;
+    border-radius:13px;
+    display:grid;place-items:center;
+    background:rgba(255,255,255,.09);
+  }
+  .card--yt .icon{background:rgba(255,45,60,.16)}
+  .card--tt .icon{background:rgba(37,244,238,.14)}
+  .card--fb .icon{background:rgba(24,119,242,.18)}
+  .meta{
+    display:flex;
+    flex-direction:column;
+    gap:2px;
+    text-align:right;
+    min-width:0;
+    flex:1 1 auto;
+  }
+  .name{
+    font-size:16px;
+    font-weight:700;
+    line-height:1.35;
+  }
+  .handle{
+    font-size:12.5px;
+    color:var(--muted);
+    direction:ltr;
+    text-align:right;
+    letter-spacing:.01em;
+  }
+  .tag{
+    flex:0 0 auto;
+    font-size:11.5px;
+    font-weight:600;
+    color:var(--muted);
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    padding:4px 9px;
+    border-radius:999px;
+    white-space:nowrap;
+  }
+  .arrow{
+    flex:0 0 auto;
+    width:18px;height:18px;
+    color:rgba(255,255,255,.42);
+    transition:transform .18s ease, color .18s ease;
+  }
+  .card:hover .arrow{color:var(--yellow);transform:translateX(-3px)}
+  .closing{
+    margin:26px auto 0;
+    font-size:13.5px;
+    line-height:1.9;
+    color:var(--muted);
+    max-width:24em;
+  }
+  .closing strong{color:var(--ink);font-weight:600}
+  .copy{
+    margin-top:18px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:9px 16px;
+    font-family:inherit;
+    font-size:12.5px;
+    font-weight:600;
+    color:var(--muted);
+    background:transparent;
+    border:1px solid var(--line);
+    border-radius:999px;
+    cursor:pointer;
+    transition:color .18s ease, border-color .18s ease;
+  }
+  .copy:hover{color:var(--ink);border-color:rgba(255,255,255,.3)}
+  .copy.done{color:var(--yellow);border-color:rgba(255,210,63,.45)}
+  .copy svg{width:14px;height:14px}
+  @media (max-width:360px){
+    .tag{display:none}
+    .handle{font-size:12px}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">
+    <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M13 15h28v6.5H32.4V42h-10.8V21.5H13V15z" fill="#ffffff"/>
+      <path d="M17.5 45.5c3.2 3.1 7.1 4.6 11.5 4.6s8.3-1.5 11.5-4.6" stroke="#ffd23f" stroke-width="3.4" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <p class="kicker">قنوات Tranzo الرسمية</p>
+  <h1>Tranzo</h1>
+  <p class="tagline">كوميديا مصرية كل يوم، فيديو جديد كل مغربية.</p>
+
+  <nav class="links" aria-label="قنوات Tranzo">
+    <a class="card card--yt" href="https://www.youtube.com/@tranzowork" target="_blank" rel="noopener">
+      <span class="icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1.5" y="4.8" width="21" height="14.4" rx="4.6" fill="#ff2d3c"/>
+          <path d="M10.2 8.9l5.6 3.1-5.6 3.1V8.9z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="meta">
+        <span class="name">يوتيوب</span>
+        <span class="handle">@tranzowork</span>
+      </span>
+      <span class="tag">الحلقات كاملة</span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <a class="card card--tt" href="https://www.tiktok.com/@tranzo017" target="_blank" rel="noopener">
+      <span class="icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13.9 2.6h2.9c.2 1.9 1.3 3.4 3.3 3.7v2.9c-1.3 0-2.5-.4-3.4-1.1v5.9c0 3.3-2.2 5.4-5.2 5.4-2.7 0-4.9-2-4.9-4.7 0-2.9 2.4-4.9 5.3-4.6v3c-1.3-.4-2.5.4-2.5 1.6 0 1 .8 1.8 1.9 1.8 1.2 0 2.1-.9 2.1-2.3V2.6z" fill="#25f4ee"/>
+          <path d="M14.6 3.3h2.9c.2 1.9 1.3 3.4 3.3 3.7v2.9c-1.3 0-2.5-.4-3.4-1.1v5.9c0 3.3-2.2 5.4-5.2 5.4-2.7 0-4.9-2-4.9-4.7 0-2.9 2.4-4.9 5.3-4.6v3c-1.3-.4-2.5.4-2.5 1.6 0 1 .8 1.8 1.9 1.8 1.2 0 2.1-.9 2.1-2.3V3.3z" fill="#fe2c55" opacity=".85"/>
+          <path d="M14.2 3h2.9c.2 1.9 1.3 3.4 3.3 3.7v2.9c-1.3 0-2.5-.4-3.4-1.1v5.9c0 3.3-2.2 5.4-5.2 5.4-2.7 0-4.9-2-4.9-4.7 0-2.9 2.4-4.9 5.3-4.6v3c-1.3-.4-2.5.4-2.5 1.6 0 1 .8 1.8 1.9 1.8 1.2 0 2.1-.9 2.1-2.3V3z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="meta">
+        <span class="name">تيك توك</span>
+        <span class="handle">@tranzo017</span>
+      </span>
+      <span class="tag">ريلز سريعة</span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+
+    <a class="card card--fb" href="https://www.facebook.com/people/Tranzo/61597476161490/" target="_blank" rel="noopener">
+      <span class="icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="12" r="10.4" fill="#1877f2"/>
+          <path d="M14.6 12.4h2.1l.3-2.4h-2.4V8.5c0-.7.2-1.2 1.2-1.2h1.3V5.1c-.6-.1-1.4-.2-2.2-.2-2.2 0-3.7 1.3-3.7 3.8V10H9v2.4h2.2V21h3.4v-8.6z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="meta">
+        <span class="name">فيسبوك</span>
+        <span class="handle">Tranzo</span>
+      </span>
+      <span class="tag">الصفحة الرسمية</span>
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </nav>
+
+  <p class="closing">الحلقة الجديدة بتنزل على التلاتة كل يوم مع <strong>المغربية</strong>.</p>
+
+  <button class="copy" id="copyBtn" type="button">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="9" y="9" width="11" height="11" rx="2.4" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M6.5 15H5.4A1.4 1.4 0 014 13.6V5.4A1.4 1.4 0 015.4 4h8.2A1.4 1.4 0 0115 5.4V6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <span id="copyLabel">نسخ لينك الصفحة</span>
+  </button>
+</main>
+<script>
+  (function () {
+    var btn = document.getElementById('copyBtn');
+    var label = document.getElementById('copyLabel');
+    var original = label.textContent;
+    btn.addEventListener('click', function () {
+      var done = function () {
+        label.textContent = 'تم النسخ';
+        btn.classList.add('done');
+        setTimeout(function () {
+          label.textContent = original;
+          btn.classList.remove('done');
+        }, 2000);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(window.location.href).then(done, function () {});
+      } else {
+        var t = document.createElement('textarea');
+        t.value = window.location.href;
+        document.body.appendChild(t);
+        t.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(t);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
