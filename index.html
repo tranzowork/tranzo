@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tranzo | قنوات Tranzo الرسمية</title>
 <meta name="description" content="معلومة جديدة كل يوم — قناة علوم ومعرفة بالعربي">
-<meta name="theme-color" content="#1b1035">
+<meta name="theme-color" content="#040d1a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tranzo">
 <meta property="og:description" content="معلومة جديدة كل يوم — قناة علوم ومعرفة بالعربي">
@@ -14,13 +14,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#150b2e;
-    --purple:#7c3aed;
-    --purple-soft:#a78bfa;
-    --yellow:#ffd23f;
-    --ink:#f8f5ff;
-    --muted:#bdb0e6;
-    --line:rgba(255,255,255,.12);
+    --navy:#040d1a;
+    --gold:#d9a354;
+    --yellow:var(--gold);
+    --ink:#faf7f0;
+    --muted:#c3c9d1;
+    --line:rgba(250,247,240,.12);
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
@@ -31,7 +30,7 @@
     justify-content:center;
     padding:44px 18px 36px;
     background:
-      radial-gradient(120% 70% at 50% -10%, #4c1d95 0%, #2a1559 38%, #150b2e 68%, #0b0620 100%);
+      radial-gradient(120% 70% at 50% -10%, #14243a 0%, #0d1b2c 38%, #040d1a 68%, #020812 100%);
     color:var(--ink);
     font-family:"Cairo","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
     -webkit-font-smoothing:antialiased;
@@ -41,8 +40,8 @@
     position:fixed;
     inset:0;
     background:
-      radial-gradient(40% 30% at 85% 8%, rgba(167,139,250,.28), transparent 70%),
-      radial-gradient(45% 35% at 10% 92%, rgba(124,58,237,.26), transparent 70%);
+      radial-gradient(40% 30% at 85% 8%, rgba(217,163,84,.16), transparent 70%),
+      radial-gradient(45% 35% at 10% 92%, rgba(10,22,39,.48), transparent 70%);
     pointer-events:none;
   }
   main{
@@ -56,11 +55,11 @@
     margin:0 auto 22px;
     border-radius:26px;
     display:grid;place-items:center;
-    background:linear-gradient(150deg,#8b5cf6 0%,#6d28d9 55%,#4c1d95 100%);
+    background:var(--navy);
     border:1px solid rgba(255,255,255,.16);
-    box-shadow:0 22px 46px -16px rgba(124,58,237,.85), inset 0 1px 0 rgba(255,255,255,.22);
+    box-shadow:0 22px 46px -16px rgba(217,163,84,.28), inset 0 1px 0 rgba(250,247,240,.18);
   }
-  .mark svg{display:block}
+  .mark img{display:block;width:100%;height:100%;object-fit:cover}
   .kicker{
     margin:0 0 10px;
     font-size:13px;
@@ -140,9 +139,9 @@
     flex:0 0 auto;
     font-size:11.5px;
     font-weight:600;
-    color:var(--muted);
-    background:rgba(255,255,255,.06);
-    border:1px solid rgba(255,255,255,.08);
+    color:var(--gold);
+    background:rgba(217,163,84,.12);
+    border:1px solid rgba(217,163,84,.26);
     padding:4px 9px;
     border-radius:999px;
     white-space:nowrap;
@@ -179,7 +178,7 @@
     transition:color .18s ease, border-color .18s ease;
   }
   .copy:hover{color:var(--ink);border-color:rgba(255,255,255,.3)}
-  .copy.done{color:var(--yellow);border-color:rgba(255,210,63,.45)}
+  .copy.done{color:var(--yellow);border-color:rgba(217,163,84,.45)}
   .copy svg{width:14px;height:14px}
   @media (max-width:360px){
     .tag{display:none}
@@ -190,10 +189,7 @@
 <body>
 <main>
   <div class="mark" aria-hidden="true">
-    <svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M13 15h28v6.5H32.4V42h-10.8V21.5H13V15z" fill="#ffffff"/>
-      <path d="M17.5 45.5c3.2 3.1 7.1 4.6 11.5 4.6s8.3-1.5 11.5-4.6" stroke="#ffd23f" stroke-width="3.4" stroke-linecap="round"/>
-    </svg>
+    <img src="assets/tranzo-avatar.png" alt="">
   </div>
 
   <p class="kicker">قنوات Tranzo الرسمية</p>
